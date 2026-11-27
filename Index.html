@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bennah's Daily - Breaking News, Politics & Entertainment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="brand-area">
+            <div class="brand-top">
+                <div class="logo-wrap">
+                    <img src="Assets/logo.png" alt="Bennah's Daily Logo" class="logo" onerror="this.style.display='none';document.getElementById('logoText').style.display='block'">
+                    <div id="logoText" class="logo-text" style="display:none;">BENNAH'S <span>DAILY</span></div>
+                </div>
+                <div class="live-badge">
+                    <span class="live-dot"></span>
+                    LIVE
+                </div>
+            </div>
+            <p class="tagline">BENNAH DAILY — EVENING ROUNDUP | MONDAY, NOVEMBER 16, 2026</p>
+        </div>
+
+        <nav class="navigation">
+            <a href="#">HOME</a>
+            <a href="#breaking">DAILY / LOCAL</a>
+            <a href="#politics">POLITICS</a>
+            <a href="#world">INTERNATIONAL</a>
+            <a href="#entertainment">ENTERTAINMENT</a>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <div class="top-story">
+            <span class="story-label">TOP STORY</span>
+            <h1>Chaos Erupts at Malava MP's Mother's Burial After Malala Endorses Sifuna</h1>
+            <p>Mourners exchanged blows near the casket of Mama Fridah Ndakwa during her burial in Kainanga Village, Kakamega County.</p>
+        </div>
+
+        <div class="news-container">
+            <h2 id="breaking">DAILY / LOCAL NEWS</h2>
+            <div class="news-grid" id="breakingNews"></div>
+
+            <h2 id="politics">POLITICS & NATIONAL AFFAIRS</h2>
+            <div class="news-grid" id="politicsNews"></div>
+
+            <h2 id="world">INTERNATIONAL NEWS</h2>
+            <div class="news-grid" id="worldNews"></div>
+
+            <h2 id="entertainment">ENTERTAINMENT</h2>
+            <div class="news-grid" id="entertainmentNews"></div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <h2>BENNAH'S DAILY</h2>
+        <p>Captain Bennah with the - News That Hits Different</p>
+        <p class="copyright">© 2026 Bennah's Daily. All Rights Reserved.</p>
+    </footer>
+
+    <!-- ARTICLE POPUP -->
+    <dialog class="article-dialog" id="articleDialog">
+        <button class="close-article" id="closeArticle">×</button>
+        <div class="article-content" id="articleContent"></div>
+    </dialog>
+
+    <script src="stories.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
